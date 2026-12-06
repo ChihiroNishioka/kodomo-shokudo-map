@@ -14433,6 +14433,45 @@
     }
   },
   {
+    "id": "kanagawa-npo-takatsu-80d43d60",
+    "name": "たんぽぽ食堂",
+    "is_sample": false,
+    "description": "会場: 学童保育たんぽぽ",
+    "address": {
+      "prefecture": "神奈川県",
+      "city": "川崎市",
+      "detail": "高津区子母口421 学童保育たんぽぽ",
+      "location_precision": "exact"
+    },
+    "lat": 35.576046,
+    "lng": 139.630569,
+    "schedule": {
+      "frequency_text": "不定期(開催日は主催者サイトで告知。受取は学童保育たんぽぽの道路側入口)",
+      "weekdays": [],
+      "time_text": "",
+      "notes": "開催日・開催時間は変更される場合があります。訪問前に必ず施設・自治体にご確認ください。"
+    },
+    "target": [
+      "child",
+      "family"
+    ],
+    "fee_text": "",
+    "contact": {
+      "phone": "未確認",
+      "url": "https://tampopo.2-d.jp/"
+    },
+    "source": {
+      "provider": "子育て支援情報サービスかながわ（高津区の子ども食堂）",
+      "license": "出所明示（転載可）",
+      "license_url": "https://c.rakuraku.or.jp/index/copyright",
+      "dataset_url": "https://c.rakuraku.or.jp/npo/map",
+      "dataset_id": "kanagawa-npo-takatsu",
+      "retrieved": "2026-10-18",
+      "last_verified": "2026-10-18",
+      "geocoder": "国土地理院 住所検索"
+    }
+  },
+  {
     "id": "3612def4cb0fe303382cd734b1e7357b-16a82971",
     "name": "どり~むキッチン",
     "is_sample": false,
