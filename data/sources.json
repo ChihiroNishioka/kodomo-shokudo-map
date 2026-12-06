@@ -1,13 +1,13 @@
 {
   "retrieved": "2026-10-18",
   "coverage": "東京都のうち、東京都オープンデータカタログに CC BY 4.0 の子ども食堂一覧CSVがある14区と、神奈川県オープンデータ（CC BY）の川崎市分。高津区は、出所を明示すれば転載できる子育て支援情報サービスかながわの子ども食堂と、許諾文が見当たらないかわさきこども食堂ネットワーク高津区一覧の事実情報（名称・住所・曜日・時間）を足している。",
-  "published_count": 389,
-  "excluded_count": 54,
+  "published_count": 390,
+  "excluded_count": 53,
   "excluded_by_reason": {
     "address_unpublished": 7,
     "address_too_coarse": 4,
     "missing_name": 1,
-    "private_home": 7,
+    "private_home": 6,
     "placeholder_address": 32,
     "geocode_failed": 1,
     "missing_address": 2
@@ -286,9 +286,9 @@
       "dataset_url": "https://c.rakuraku.or.jp/npo/map",
       "dataset_id": "kanagawa-npo-takatsu",
       "input_rows": 10,
-      "published_rows": 5,
+      "published_rows": 6,
       "excluded": {
-        "private_home": 2,
+        "private_home": 1,
         "missing_address": 1
       },
       "duplicate_rows": 2,
